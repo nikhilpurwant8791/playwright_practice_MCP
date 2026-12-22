@@ -1,0 +1,23 @@
+{
+  "name": "playwright_practice_mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikhilpurwant8791/playwright_practice_MCP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nikhilpurwant8791/playwright_practice_MCP/issues"
+  },
+  "homepage": "https://github.com/nikhilpurwant8791/playwright_practice_MCP#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
